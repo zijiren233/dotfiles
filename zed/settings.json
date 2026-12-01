@@ -144,8 +144,10 @@
     "allow_data_collection": "no",
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
     "button": false,
-    "sidebar_side": "right",
     "dock": "right",
     "flexible": true,
     "limit_content_width": true,
@@ -194,7 +196,7 @@
     "calt": true,
     "liga": true,
   },
-  "ui_font_family": "Maple Mono Normal NFMono CN",
+  "ui_font_family": "Maple Mono Normal NFM CN",
   "ui_font_fallbacks": [
     "Maple Mono Normal NF CN",
     "Maple Mono NF",
